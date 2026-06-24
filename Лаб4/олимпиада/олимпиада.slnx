@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="олимпиада/олимпиада.vcxproj" Id="39611cc8-cb42-482f-81b2-692ba6c6f559" />
+</Solution>
