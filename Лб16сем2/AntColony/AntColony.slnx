@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AntColony/AntColony.vcxproj" Id="58f7ad36-ef29-411b-a0ec-e2560c80e268" />
+</Solution>

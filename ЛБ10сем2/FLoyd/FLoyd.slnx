@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FLoyd/FLoyd.vcxproj" Id="44496be4-8722-4d62-9ea1-bebdfef931e7" />
+</Solution>
